@@ -7,4 +7,4 @@ A prototype memory companion for people with mild memory loss.
 
 Built with HTML, CSS and JavaScript. Data stays in the browser. Open `index.html` to run.
 
-Idea inspired by [ATTI](https://github.com/H0ngJu/atti). The code here is separate.
+
